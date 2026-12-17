@@ -18,7 +18,7 @@
   <text x="410" y="122" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" text-anchor="end">23.5%</text>
   <circle cx="30" cy="146" r="5" fill="#3572A5"/>
   <text x="44" y="150" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">Python</text>
-  <text x="410" y="150" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" text-anchor="end">9.0%</text>
+  <text x="410" y="150" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" text-anchor="end">8.9%</text>
   <circle cx="30" cy="174" r="5" fill="#3178c6"/>
   <text x="44" y="178" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">TypeScript</text>
   <text x="410" y="178" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" text-anchor="end">5.5%</text>
